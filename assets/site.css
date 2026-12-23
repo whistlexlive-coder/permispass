@@ -172,3 +172,58 @@ footer .flogo{border-radius:8px}
 .market:nth-child(2){background:rgba(255,255,255,.1)}
 .market h3{display:flex;align-items:center;gap:8px}
 .market h3::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+/* cahiers PDF */
+.cah{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+@media (max-width:860px){.cah{grid-template-columns:1fr}}
+.cah-img{margin:0;border-radius:var(--r);overflow:hidden;box-shadow:0 18px 40px rgba(15,27,45,.18);border:1px solid var(--line);max-width:420px}
+.cah-list{list-style:none;margin:0 0 8px;padding:0;border-top:1px solid var(--line)}
+.cah-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.cah-parts{display:flex;gap:6px;flex-shrink:0}
+.cah-parts b{font-size:.78rem;font-weight:600;padding:3px 9px;border-radius:999px;background:rgba(4,53,157,.08);color:var(--brand,#04359D);white-space:nowrap}
+.cah-soon{color:var(--muted);font-size:.92rem;margin:0 0 18px}
+.cah-prices{margin:22px 0 18px}
+.cah-feats{margin:0 0 20px;padding-left:20px;color:var(--muted);font-size:.95rem}
+.cah-cta{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.cah-cta span{font-size:.85rem;color:var(--muted)}
+.cah-prices{gap:14px}
+.cah-prices .card{padding:20px 18px}
+.cah-prices h3{font-size:1rem}
+.cah-prices .amt{font-size:1.9rem;white-space:nowrap}
+.cah-prices p{font-size:.9rem;line-height:1.45}
+/* bouton Cahiers d’exercices */
+.nav-btn{flex-shrink:0;font-weight:700;font-size:.9rem;text-decoration:none;color:#fff;background:var(--brand);border-radius:99px;padding:8px 16px;white-space:nowrap}
+.nav-btn:hover{filter:brightness(1.12)}
+@media (max-width:860px){.top .nav-btn{margin-left:auto}.top .nav-btn+.lang{margin-left:0}}
+/* offre de lancement des cahiers */
+.launch-strip{display:block;background:var(--accent);color:var(--on-accent);text-align:center;padding:10px 16px;font-size:.95rem;line-height:1.4;text-decoration:none}
+.launch-strip b{font-family:Poppins,sans-serif;font-weight:800;letter-spacing:.02em}
+.launch-strip u{font-weight:700;white-space:nowrap}
+.launch-strip:hover u{text-decoration-thickness:2px}
+.launch{background:linear-gradient(115deg,var(--accent) 0%,#ffd76a 100%);color:var(--on-accent);border-radius:var(--r);padding:22px 26px;margin:26px 0 30px;box-shadow:0 14px 30px rgba(245,162,15,.30)}
+.launch .l-date{display:inline-block;background:var(--dark);color:#fff;border-radius:99px;padding:4px 12px;font-weight:700;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase}
+.launch .l-h{display:block;font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(1.45rem,2.5vw,2.05rem);line-height:1.12;margin:12px 0 4px}
+.launch .l-sub{display:block;font-size:1.12rem;font-weight:600}
+.ocards{margin-top:0;overflow:visible}
+.ocards .ocard{position:relative;overflow:visible;padding-top:28px}
+.ocard .opill{position:absolute;top:-12px;left:14px;background:var(--brand);color:#fff;font-weight:800;font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;border-radius:99px;padding:4px 10px;white-space:nowrap}
+.ocard h3{margin:0}
+.ocard .olbl{margin:3px 0 0;color:var(--muted);font-size:.9rem;line-height:1.35}
+.cah-prices .ocard .amt{white-space:nowrap;color:var(--brand);margin:10px 0 8px}
+.ocard .amt small{color:var(--brand)}
+.ocard .osub{margin:2px 0 0;font-size:.88rem;line-height:1.4}
+.ocard .amt+.osub{font-weight:700;color:var(--dark)}
+.ocard.star{border:3px solid var(--accent);background:linear-gradient(180deg,#fff6df 0%,#fff 70%);box-shadow:0 18px 40px rgba(245,162,15,.32)}
+.ocard.star .opill{background:var(--accent);color:var(--on-accent)}
+.cah-prices .ocard.star .amt{font-size:2.6rem}
+.onote{font-size:.85rem;color:var(--muted);margin:2px 0 18px}
+
+@media (max-width:480px){.top .nav-btn{display:none}.top .nav-btn+.lang{margin-left:auto}}
+
+/* bande des partenaires : 18 emplacements de logos */
+.pf-band .wrap{padding-top:30px;padding-bottom:32px;gap:14px 22px}
+.pf-band .pf-h{flex:1;font-size:.9rem}
+.pf-logos.pf18{order:3;flex:1 1 100%;display:grid;grid-template-columns:repeat(9,1fr);gap:12px;border:0;padding:0;min-height:0}
+.pf-slot{aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;text-align:center;background:#fff;border:1.5px dashed #c3ccd9;border-radius:12px;font-size:.62rem;font-weight:600;letter-spacing:.06em;color:var(--muted);overflow:hidden;padding:6px}
+.pf-slot img{max-width:100%;max-height:100%;height:auto;width:auto;object-fit:contain}
+@media (max-width:900px){.pf-logos.pf18{grid-template-columns:repeat(6,1fr)}}
+@media (max-width:560px){.pf-logos.pf18{grid-template-columns:repeat(3,1fr);gap:10px}}

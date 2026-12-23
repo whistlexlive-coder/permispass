@@ -8,3 +8,15 @@ a{color:#1d4ed8}footer{margin-top:40px;font-size:.85em;color:#6b7280;border-top:
 @media (prefers-color-scheme:dark){body{background:#0b1220;color:#e5e7eb}h1,h2{color:#93c5fd}th{background:#1f2937}th,td{border-color:#374151}.note{background:#111827}a{color:#93c5fd}}
 .pf-band{margin-top:40px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:.9em}.pf-band strong{color:#0A2E62;text-transform:uppercase;letter-spacing:.06em;font-size:.85em}.pf-logos{flex:1;min-width:220px;border:1.5px dashed #d1d5db;border-radius:10px;padding:8px 12px;color:#6b7280}.pf-logos img{height:32px;width:auto;margin-right:10px}
 @media (prefers-color-scheme:dark){.pf-band strong{color:#93c5fd}.pf-logos{border-color:#374151}}
+
+/* bande des partenaires : 18 emplacements de logos */
+.pf-band{padding:22px 0 8px;border-top:1px solid #e5e7eb}.pf-band strong{flex:1}
+.pf-logos.pf18{order:3;flex:1 1 100%;min-width:0;display:grid;grid-template-columns:repeat(6,1fr);gap:10px;border:0;padding:0}
+.pf-slot{aspect-ratio:3/2;display:flex;align-items:center;justify-content:center;text-align:center;border:1.5px dashed #d1d5db;border-radius:10px;font-size:.6rem;font-weight:600;letter-spacing:.05em;color:#6b7280;overflow:hidden;padding:4px}
+.pf-slot img{max-width:100%;max-height:100%;object-fit:contain}
+@media (max-width:560px){.pf-logos.pf18{grid-template-columns:repeat(3,1fr)}}
+@media (prefers-color-scheme:dark){.pf-band{border-color:#374151}.pf-slot{border-color:#374151;color:#9ca3af}}
+
+/* petits telephones : les longs liens passent a la ligne */
+@media (max-width:480px){h1,h2,p,li{overflow-wrap:anywhere}}
+nav{display:flex;flex-wrap:wrap;gap:4px 12px}nav a{margin-right:0}
