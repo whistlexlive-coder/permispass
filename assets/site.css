@@ -238,3 +238,17 @@ footer .flogo{border-radius:8px}
 .cah-parts .cah-btn:hover{background:var(--brand);color:#fff;transform:translateY(-1px)}
 .cah-parts .cah-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .cah-gift{background:#fff6d8;border-left:4px solid var(--accent);border-radius:8px;padding:10px 14px;font-size:.92rem;margin:14px 0;color:var(--ink,#1b2430)}
+
+/* vente cahier par cahier */
+.cah-body h3.cah-h2{margin-top:26px}
+.cah-list li.cah-o,.cah-list li.cah-f{align-items:flex-start}
+.cah-o .cah-ex,.cah-f .cah-ex{font-weight:600}
+.cah-ex small{display:block;font-weight:400;color:var(--muted);font-size:.86rem;line-height:1.45;margin-top:3px}
+.cah-o{flex-wrap:wrap}.cah-o .cah-ex{flex:1 1 100%}
+.cah-parts.cah-add{flex:1 1 100%;flex-wrap:wrap;align-items:center;gap:8px;padding-bottom:4px}
+.cah-add i{font-style:normal;font-size:.86rem;color:var(--ink)}
+.cah-parts.cah-add .cah-btn{background:var(--brand);border-color:var(--brand);color:#fff;font-size:.86rem;padding:7px 14px}
+.cah-parts.cah-add .cah-btn:hover{background:var(--dark)}
+.cah-f .cah-parts{align-items:center}
+.cah-parts .cah-tag{font-size:.74rem;font-weight:700;padding:3px 9px;border-radius:999px;background:#fff6d8;color:#5c4300;white-space:nowrap}
+@media (max-width:480px){.cah-f{flex-wrap:wrap}.cah-f .cah-ex{flex:1 1 100%}}

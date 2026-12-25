@@ -87,9 +87,11 @@
       });
       f.appendChild(bf); choix.appendChild(f);
     }
+    if (!CAT.examens.length) choix.appendChild(el("p", "pn-vide", T.aucun));
     CAT.examens.forEach(function (e) {
       var r = el("div", "pn-ex");
       var t = el("div", "pn-ex-t"); t.appendChild(el("b", null, e.nom[lang]));
+      if (e.note) t.appendChild(el("small", "pn-note-ex", e.note[lang]));
       t.appendChild(el("small", null, T.unePartie + " " + argent(e.une) + " · " + T.deuxParties + " " + argent(prixDeux(e))));
       r.appendChild(t);
       var bs = el("div", "pn-btns");
@@ -147,10 +149,12 @@
     }).catch(function () { msg.className = "pn-msg err"; msg.textContent = T.errPanne; rendre(); });
   });
 
+  var refuse = false;
   var ajout = q.getAll("ajout");
   if (ajout.length) {
     ajout.forEach(function (v) {
       var m = /^([a-z0-9_]+)-([12])$/.exec(v);
+      if (m && !ex(m[1])) refuse = true;
       if (m && ex(m[1]) && !a(m[1], +m[2])) panier.push({ code: m[1], part: +m[2] });
     });
     ecrire(panier);
@@ -158,5 +162,6 @@
   }
   if (q.get("paye") === "1") { panier = []; ecrire(panier); msg.className = "pn-msg ok"; msg.textContent = T.merci; }
   else if (q.get("annule") === "1") { msg.className = "pn-msg"; msg.textContent = T.annule; }
+  else if (refuse) { msg.className = "pn-msg err"; msg.textContent = T.nonOuvert; }
   rendre();
 })();

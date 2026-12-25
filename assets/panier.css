@@ -34,3 +34,5 @@
 @media (max-width:380px){.pn-retour{display:none}.pn h1{font-size:1.6rem}}
 .pn-avis{font-size:.82rem;line-height:1.45;color:var(--muted,#5b6573);margin:10px 0 12px}
 .pn-avis a{color:var(--brand,#04359D);text-decoration:underline}
+.pn-ex-t{flex:1 1 auto;min-width:0}
+.pn-ex-t small{display:block}
